@@ -12,6 +12,21 @@
         <version>4.0.1</version>
     </parent>
 
+    <developers>
+        <developer>
+            <id>jrg</id>
+            <name>Jesus Rojo</name>
+            <timezone>America/Mexico_City</timezone>
+        </developer>
+    </developers>
+
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.targer>21</maven.compiler.targer>
+        <project.build.sourceEnconding>UTF-8</project.build.sourceEnconding>
+        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+    </properties>
+
     <build>
         <finalName>FirstSpringBootApp</finalName>
         <resources>
